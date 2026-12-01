@@ -37,6 +37,19 @@ const deals = [
   affiliateLink: "#affiliate-link-placeholder"
 },
 {
+  title: "FREE Dunkin' Coffee ☕",
+  category: "Food",
+  benefit: "FREE",
+  description: "1 MILLION FREE Coffees! Dunkin' Rewards members can enter code SHARETHEJOY in the Dunkin' app on Nov 30 to unlock a FREE hot or iced coffee (small, medium or large). Redeem Dec 1, while supplies last. Excludes Cold Brew, Nitro Cold Brew and XL hot coffee.",
+  expires: "Redeem Dec 1, 2026",
+  expiryDate: "2026-12-01",
+  posted: "Nov 30, 2026",
+  postingDate: "2026-11-30",
+  emoji: "☕",
+  code: "SHARETHEJOY",
+  affiliateLink: "https://www.dunkindonuts.com/en/dunkinrewards"
+},
+{
   title: "Chipotle Back Home BOGO: Buy One Entrée, Get One FREE",
   category: "Food",
   benefit: "1 FREE Entrée",
