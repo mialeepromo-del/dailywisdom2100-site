@@ -45,7 +45,7 @@ const deals = [
   expiryDate: "2026-12-12",
   posted: "Dec 01, 2026",
   postingDate: "2026-12-01",
-  image: "images/Einstein 12 Days of Everything.jpg",
+  image: "images/media-generation-einstein-12-days-of-everything-0-be6e9790-040a-4e73-b812-a8483d0dce48.jpg",
   emoji: "🥯",
   code: "No code needed",
   // TODO(affiliate): no Einstein Bros. program in our stack; direct URL fallback.
