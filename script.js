@@ -45,6 +45,7 @@ const deals = [
   expiryDate: "2026-12-01",
   posted: "Nov 30, 2026",
   postingDate: "2026-11-30",
+  image: "images/Dunkin’ Free Coffee Promo.png",
   emoji: "☕",
   code: "SHARETHEJOY",
   affiliateLink: "https://www.dunkindonuts.com/en/dunkinrewards"
