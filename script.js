@@ -37,6 +37,21 @@ const deals = [
   affiliateLink: "#affiliate-link-placeholder"
 },
 {
+  title: "12 Days of Everything — Einstein Bros. Bagels",
+  category: "Food",
+  benefit: "FREE BAGEL & MORE",
+  description: "Einstein Bros. Rewards members unlock a new offer every day, Dec 1–12: Dec 1 FREE Bagel & Shmear; Dec 2 & 11 $10 Brunch for Two; Dec 3 & 9 $7 Half Dozen; Dec 4 & 8 $1 bottled Coca-Cola with purchase; Dec 5 FREE cold foam upgrade with iced beverage purchase; Dec 6 FREE Sweet Treat with purchase; Dec 7 & 12 $5 Classic Egg Sandwich; Dec 10 $11 Baker's Dozen & Shmear. Plus two new $5.99 Everything Egg Sandwiches (Swalty & Spicy) through Jan 12. Redeem in the app; participating locations only.",
+  expires: "December 1–12, 2026",
+  expiryDate: "2026-12-12",
+  posted: "Dec 01, 2026",
+  postingDate: "2026-12-01",
+  image: "images/Einstein 12 Days of Everything.jpg",
+  emoji: "🥯",
+  code: "No code needed",
+  // TODO(affiliate): no Einstein Bros. program in our stack; direct URL fallback.
+  affiliateLink: "https://www.einsteinbros.com/"
+},
+{
   title: "FREE Dunkin' Coffee ☕",
   category: "Food",
   benefit: "FREE",
