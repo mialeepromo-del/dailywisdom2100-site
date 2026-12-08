@@ -37,6 +37,21 @@ const deals = [
   affiliateLink: "#affiliate-link-placeholder"
 },
 {
+  title: "12 Days of Sweet Deals — Paris Baguette",
+  category: "Food",
+  benefit: "FREE PASTRY & MORE",
+  description: "Paris Baguette's PB Rewards members unlock a new offer every day, Dec 9–20: Dec 9 FREE pastry with any purchase (National Pastry Day); Dec 10 $5 medium coffee + pastry combo; Dec 11 $3 off salad, sandwich or wrap; Dec 12 $5 off $20+; Dec 13 $3 medium latte or hot chocolate; Dec 14 buy one pastry, get one FREE (limit 1); Dec 15 $5 cake slice or tart; Dec 16 FREE medium coffee with purchase; Dec 17 FREE pastry with beverage purchase; Dec 18 $3 medium latte or mocha; Dec 19 10% off; Dec 20 FREE chocolate bar with $20+ purchase. Redeem in the PB Rewards app; participating locations only.",
+  expires: "December 9–20, 2026",
+  expiryDate: "2026-12-20",
+  posted: "Dec 07, 2026",
+  postingDate: "2026-12-07",
+  image: "images/paris-baguette-12-days-sweet-deals.jpg",
+  emoji: "🎄",
+  code: "No code needed",
+  // TODO(affiliate): no Paris Baguette program in our stack; direct URL fallback.
+  affiliateLink: "https://www.parisbaguette.com/rewards"
+},
+{
   title: "12 Days of Everything — Einstein Bros. Bagels",
   category: "Food",
   benefit: "FREE BAGEL & MORE",
