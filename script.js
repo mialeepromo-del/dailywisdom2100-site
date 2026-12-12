@@ -37,6 +37,20 @@ const deals = [
   affiliateLink: "#affiliate-link-placeholder"
 },
 {
+  title: "Starbucks \u2014 Buy $50 in Gift Cards, Get a FREE Drink",
+  category: "Gift Cards",
+  benefit: "FREE DRINK",
+  description: "Buy $50 or more in physical Starbucks Gift Cards in a single in-store transaction on December 12 and get one FREE handcrafted drink (up to $10 value).<br><br>December 12, 2026 \u2014 one day only. In store only, participating stores, while supplies last. Free drink must be redeemed at the time of purchase.",
+  expires: "December 12, 2026",
+  expiryDate: "2026-12-12",
+  posted: "Dec 11, 2026",
+  postingDate: "2026-12-11",
+  image: "images/starbucks-gift-card-free-drink.svg",
+  emoji: "\u2615",
+  code: "No code needed",
+  affiliateLink: "https://www.starbucks.com/"
+},
+{
   title: "12 Days of Sweet Deals — Paris Baguette",
   category: "Food",
   benefit: "FREE PASTRY & MORE",
