@@ -37,6 +37,20 @@ const deals = [
   affiliateLink: "#affiliate-link-placeholder"
 },
 {
+  title: "The Coffee Bean & Tea Leaf \u2014 FREE Regular-Size Drink (Dec 24)",
+  category: "Food",
+  benefit: "FREE DRINK",
+  description: "12 Days of Gifts: on December 24, The Coffee Bean Rewards members get a FREE regular-size drink.<br><br>December 24, 2026 \u2014 one day only. Rewards members only, participating locations, while supplies last. New to the app? Tap below to sign up and get a free drink after your first visit.",
+  expires: "December 24, 2026",
+  expiryDate: "2026-12-24",
+  posted: "Dec 22, 2026",
+  postingDate: "2026-12-22",
+  image: "images/coffee-bean-free-drink-dec24.svg",
+  emoji: "\u2615",
+  code: "No code needed",
+  affiliateLink: "http://coffeebeanrewards.com/refer/MiaoLee3370"
+},
+{
   title: "Starbucks \u2014 Buy $50 in Gift Cards, Get a FREE Drink",
   category: "Gift Cards",
   benefit: "FREE DRINK",
