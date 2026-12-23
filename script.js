@@ -48,7 +48,7 @@ const deals = [
   image: "images/coffee-bean-free-drink-dec24.svg",
   emoji: "\u2615",
   code: "No code needed",
-  affiliateLink: "http://coffeebeanrewards.com/refer/MiaoLee3370"
+  affiliateLink: "https://coffeebeanrewards.com/refer/MiaoLee3370"
 },
 {
   title: "Starbucks \u2014 Buy $50 in Gift Cards, Get a FREE Drink",
