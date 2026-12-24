@@ -37,6 +37,20 @@ const deals = [
   affiliateLink: "#affiliate-link-placeholder"
 },
 {
+  title: "Peet's Coffee \u2014 FREE Small Drip Coffee or Hot Brewed Tea (Dec 24)",
+  category: "Food",
+  benefit: "FREE COFFEE",
+  description: "Stop in on December 24 for a FREE small drip coffee or hot brewed tea. No purchase necessary.<br><br>December 24, 2026 \u2014 one day only, in store only (not available in the app). One per person, beverage modifiers excluded, participating Peet's retail locations only; excludes airports, supermarkets, licensed locations and online purchases.",
+  expires: "December 24, 2026",
+  expiryDate: "2026-12-24",
+  posted: "Dec 24, 2026",
+  postingDate: "2026-12-24",
+  image: "images/peets-free-coffee-dec24.svg",
+  emoji: "\u2615",
+  code: "No code needed",
+  affiliateLink: "https://www.peets.com/"
+},
+{
   title: "The Coffee Bean & Tea Leaf \u2014 Buy Dec 24, Get a FREE Regular-Size Drink Dec 26\u201331",
   category: "Food",
   benefit: "FREE DRINK",
