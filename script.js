@@ -37,12 +37,12 @@ const deals = [
   affiliateLink: "#affiliate-link-placeholder"
 },
 {
-  title: "The Coffee Bean & Tea Leaf \u2014 FREE Regular-Size Drink (Dec 24)",
+  title: "The Coffee Bean & Tea Leaf \u2014 Buy Dec 24, Get a FREE Regular-Size Drink Dec 26\u201331",
   category: "Food",
   benefit: "FREE DRINK",
-  description: "12 Days of Gifts: on December 24, The Coffee Bean Rewards members get a FREE regular-size drink.<br><br>December 24, 2026 \u2014 one day only. Rewards members only, participating locations, while supplies last. New to the app? Tap below to sign up and get a free drink after your first visit.",
-  expires: "December 24, 2026",
-  expiryDate: "2026-12-24",
+  description: "12 Days of Gifts: make a purchase on December 24 as a The Coffee Bean Rewards member and earn a FREE regular-size drink to redeem December 26-31.<br><br>Purchase required on December 24, 2026. Rewards members only, participating locations, while supplies last. New to the app? Tap below to sign up and get a free drink after your first visit.",
+  expires: "December 31, 2026",
+  expiryDate: "2026-12-31",
   posted: "Dec 22, 2026",
   postingDate: "2026-12-22",
   image: "images/coffee-bean-free-drink-dec24.svg",
