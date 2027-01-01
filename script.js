@@ -37,6 +37,20 @@ const deals = [
   affiliateLink: "#affiliate-link-placeholder"
 },
 {
+  title: "Peet's Coffee \u2014 3 Orders, 1 FREE Drink (Peet's Challenge)",
+  category: "Food",
+  benefit: "FREE DRINK",
+  description: "Order or check in on the Peet's app on 3 days in January and get a FREE medium drink of your choice.<br><br>January 1\u201331, 2027. Peetnik Rewards members, app order or check-in required. Participating locations; check the app for your challenge progress and reward details.",
+  expires: "January 31, 2027",
+  expiryDate: "2027-01-31",
+  posted: "Jan 01, 2027",
+  postingDate: "2027-01-01",
+  image: "images/peets-challenge-jan2027.svg",
+  emoji: "\u2615",
+  code: "No code needed",
+  affiliateLink: "https://www.peets.com/"
+},
+{
   title: "Peet's Coffee \u2014 FREE Small Drip Coffee or Hot Brewed Tea (Dec 24)",
   category: "Food",
   benefit: "FREE COFFEE",
